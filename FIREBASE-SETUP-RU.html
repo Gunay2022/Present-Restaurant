@@ -1,0 +1,60 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PRÉSENT — загрузка Firebase на GitHub</title><style>body{max-width:900px;margin:40px auto;padding:0 24px;font:17px/1.65 system-ui;color:#25342c;background:#faf8f2}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}</style><body><pre>PRÉSENT — ОКОНЧАТЕЛЬНАЯ ВЕРСИЯ FIREBASE
+Проверено 10 декабря 2026 года.
+
+Firebase уже настроен: проект gunaygaraeva-88572, Anonymous включён, Rules опубликованы. firebase-config.js заполнен. Повторно создавать проект или менять конфигурацию не нужно.
+
+ПРОВЕРКА
+Настоящая база Firebase: создание общей службы, посадка 2 гостей, заказ Garden lemonade, заметка, отправка, приготовление, готовность, подача, запись оплаты Cash ₺180 и освобождение стола — успешно. Изменения появились во второй вкладке, история сохранилась после перезагрузки. В базе один учебный оплаченный чек, все 14 столов свободны. Это учебная запись, деньги не списывались.
+
+ШАГ 1. СКАЧАТЬ И РАСПАКОВАТЬ
+Используй PRESENT-Firebase-FINAL-GitHub.zip. Нажми правой кнопкой по архиву → Извлечь всё / Extract All. Открой извлечённую папку. Архив целиком на GitHub загружать не нужно.
+
+ШАГ 2. ОТКРЫТЬ РЕПОЗИТОРИЙ
+https://github.com/Gunay2022/Present-Restaurant
+Вкладка Code → ветка main → Add file → Upload files.
+
+ШАГ 3. ЗАГРУЗИТЬ 9 ФАЙЛОВ
+Выдели и перетащи все девять файлов из корня архива в окно загрузки:
+management.html
+app-firebase.js
+firebase-store.js
+firebase-state.js
+firebase-config.js
+styles-firebase.css
+engine.js
+menu.js
+FIREBASE-SETUP-RU.html
+
+Загружай сами файлы в корень репозитория, рядом с index.html. Не загружай папку-обёртку. Файлы с совпадающими названиями будут обновлены. index.html и menu.html остаются на месте: сайт ресторана, изображения и YouTube не требуют замены.
+
+ШАГ 4. СОХРАНИТЬ
+В разделе Commit changes:
+Commit message: Connect PRESENT management to Firebase
+Описание можно оставить пустым.
+Выбери Commit directly to the main branch → Commit changes.
+Если загрузка предлагает pull request, его нужно затем объединить в main.
+
+ШАГ 5. ДОЖДАТЬСЯ ПУБЛИКАЦИИ
+Actions → pages build and deployment → дождись зелёного успешного результата.
+Не создавай новый репозиторий и не меняй настройки Pages.
+
+ШАГ 6. ОТКРЫТЬ ПРОГРАММУ
+https://gunay2022.github.io/Present-Restaurant/management.html
+Нажми Ctrl+F5. Должно появиться Firebase connected. Пароль вводить не нужно. База уже создана, нажимать Create shared service или сбрасывать данные не требуется.
+Открой тот же адрес на телефоне: заказ и статус стола должны обновляться на обоих устройствах. Проверка на опубликованном GitHub Pages выполняется после загрузки этих файлов; текущая успешная облачная проверка проведена через локальный веб-сервер с настоящим Firebase.
+
+ДАННЫЕ И РЕЗЕРВНЫЕ КОПИИ
+Data &amp; guide → Download JSON backup сохраняет копию. Старые локальные записи не переносятся автоматически. Restore backup to Firebase, Load demo for all devices и Reset заменяют общую базу для всех устройств. Для обычной проверки эти команды не нужны.
+Это общая школьная демонстрация: человек со ссылкой может менять демоданные. Не добавляй личные данные настоящих гостей. При потере соединения запись блокируется до восстановления Firebase.
+
+ЕСЛИ ВОЗНИКЛА ОШИБКА
+Firebase setup required: проверь, что загружен firebase-config.js из окончательного архива.
+Firebase denied database access: проверь Realtime Database → Rules в проекте gunaygaraeva-88572.
+Enable Anonymous sign-in: Authentication → Sign-in method → Anonymous → Enable.
+auth/unauthorized-domain: Authentication → Settings → Authorized domains → Add domain → gunay2022.github.io (без https:// и пути).
+Старая версия программы: дождись успешного Actions и обнови Ctrl+F5.
+Файлы HTML с модулями открывай через GitHub Pages, не двойным щелчком с диска.
+
+ДОПОЛНИТЕЛЬНЫЕ МАТЕРИАЛЫ
+Папка documentation содержит исходные Rules, описание и тесты. Она не нужна для запуска в браузере. Загрузка database.rules.json на GitHub сама по себе не публикует правила Firebase; ты уже опубликовала их в консоли.
+</pre></body></html>
